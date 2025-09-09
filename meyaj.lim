@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.4">
+    <config>
+        <idioma>0</idioma>
+        <licencia></licencia>
+        <corfondo>ffffff</corfondo>
+        <cormensaxes>000000</cormensaxes>
+        <cortexto>000000</cortexto>
+        <titulo>Meyajo'ob</titulo>
+        <autor>María Angélica Briceño Chab</autor>
+        <imaxefondo posx="24" posy="34" trans="100">fondo_2.png</imaxefondo>
+        <aspectosup >fondo 4.png</aspectosup>
+        <aspectoinf >fondo 2.png</aspectoinf>
+        <informe>1</informe>
+        <botonson>1</botonson>
+        <maximizar>1</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="" modo="1" >Ma'alob</correcto>
+        <incorrecto son="" modo="1" >Ma' ma'alobi'</incorrecto>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>2</tipo>
+              <imaxe auto="1"  posx="276" posy="-3">fondo_4.png</imaxe>
+        </paxina>
+        <paxina id="2" >
+              <tipo>17</tipo>
+              <cabeceira>Kaxant u nuup</cabeceira>
+              <parellas>01e03be314ca9ba23f75795d95883c79.jpg</parellas>
+              <parellas>10a6909e1270f883a9bc348f0ab9692f.jpg</parellas>
+              <parellas>1859a9b48ad5376ec4137a3264abc8c7.jpg</parellas>
+              <parellas>1d4931fc2471aea835381ca135066da8.jpg</parellas>
+              <parellas>4030977f386563356c8e62ed9b8b09b6.jpg</parellas>
+              <parellas>513286953cfb4641445012a3c233b042.jpg</parellas>
+              <cfondo>FFFFFF</cfondo>
+              <ctapa>000000</ctapa>
+              <tempo>45</tempo>
+        </paxina>
+        <paxina id="3" >
+              <tipo>14</tipo>
+              <cabeceira>Nupo&apos;ob</cabeceira>
+              <peza imaxe="10a6909e1270f883a9bc348f0ab9692f.jpg" texto="ajpolis" son="">10a6909e1270f883a9bc348f0ab9692f.jpg</peza>
+              <peza imaxe="01e03be314ca9ba23f75795d95883c79.jpg" texto="chuk kay " son="">01e03be314ca9ba23f75795d95883c79.jpg</peza>
+              <peza imaxe="6db36456ad72263826ce823632694c48.jpg" texto="tup k&apos;áak&apos;" son="">6db36456ad72263826ce823632694c48.jpg</peza>
+              <cfondo>84E1FD</cfondo>
+        </paxina>
+        <paxina id="4" >
+              <tipo>3</tipo>
+              <cabeceira>Ba&apos;ax oochelil yani&apos;</cabeceira>
+              <imaxe>a45b50dd1ce14d64933170b0afd789be.jpg</imaxe>
+              <filas>4</filas>
+              <columnas>4</columnas>
+              <reixa>0</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="5" >
+              <tipo>43</tipo>
+              <cabeceira>Na&apos;at ba&apos;ax ts&apos;íibta&apos;ani&apos;</cabeceira>
+              <imaxe>barrer.jpg</imaxe>
+              <completa post="">In wojel míis</completa>
+        </paxina>
+        <paxina id="6" >
+              <tipo>4</tipo>
+              <cabeceira>Kaxant u k&apos;aaba&apos;</cabeceira>
+              <modo>2</modo>
+              <sopa enun="513286953cfb4641445012a3c233b042.jpg">ixka&apos;ansaj</sopa>
+              <sopa enun="6db36456ad72263826ce823632694c48.jpg">tupk&apos;áak&apos;</sopa>
+              <sopa enun="d76418f406971b8b0c02d158e159d920.jpg">ts&apos;akyaj</sopa>
+              <sopa enun="4030977f386563356c8e62ed9b8b09b6.jpg">jots&apos;koj</sopa>
+              <sopa enun="01e03be314ca9ba23f75795d95883c79.jpg">chukkay</sopa>
+              <sopa enun="82b6a0b16f06f59b0e11e27a7ef25f1b.jpg">k&apos;alpaach</sopa>
+              <sopa enun="10a6909e1270f883a9bc348f0ab9692f.jpg">ajpolis</sopa>
+              <sopa enun="a9c0cdb48971b8caa8c185a07f72e5e5.jpg">xtats&apos;nook&apos;</sopa>
+              <enunciado>0</enunciado>
+              <colorea>1</colorea>
+              <cadro>0</cadro>
+              <fondo>hsgdfbanqweerysopapsuhdcmsbstravajsdhbdl</fondo>
+        </paxina>
+        <paxina id="7" >
+              <tipo>10</tipo>
+              <cabeceira>Ts&apos;íibt ba&apos;ax u k&apos;áat u ya&apos;al ich kastelant&apos;aan</cabeceira>
+              <imaxe>bc10b3d83e8aa260977fb250f05c2f60.jpg</imaxe>
+              <pregunta res="¿Qué haces?">Ba&apos;ax ka betik</pregunta>
+              <pregunta res=" Estoy leyendo">Táan in xook</pregunta>
+              <pregunta res="Estoy cantando">Táan in k&apos;aay</pregunta>
+              <pregunta res="¿Dónde vas? ">Tu&apos;ux ka bin</pregunta>
+        </paxina>
+        <paxina id="8" >
+              <tipo>18</tipo>
+              <cabeceira>Yéey ba&apos;ax t&apos;aanil chukbesik</cabeceira>
+              <modo>3</modo>
+              <completa ant="Uts tin " post="boom">wich</completa>
+              <completa ant="Uts tin " post="xook">t&apos;aan</completa>
+              <completa ant="Bix " post="k&apos;aaba&apos;">a</completa>
+              <completa ant="Ma&apos;alob " post="k&apos;íin">chíinil</completa>
+              <completa ant="Chan xi&apos;ipale&apos;" post="u xook ">táan</completa>
+              <completa ant="Jump&apos;éel " post="xook">najil</completa>
+        </paxina>
+        <paxina id="9" >
+              <tipo>19</tipo>
+              <cabeceira>Na&apos;at ba&apos;ax ku ya&apos;alik</cabeceira>
+              <imaxe>regar.jpg</imaxe>
+              <texto><![CDATA[Ba'ax ku beetik]]></texto>
+              <resp texto="aábcdefghijklmnñoópkrstuvwxyz">Táan u jóoyab</resp>
+              <modo>0</modo>
+              <forma>0</forma>
+        </paxina>
+        <paxina id="10" >
+              <tipo>13</tipo>
+              <cabeceira>Nup maayat&apos;aan yéetel ba&apos;ax u k&apos;áat u ya&apos;alej</cabeceira>
+              <unir texto="Peek&apos;">perro</unir>
+              <unir texto="Miis">gato</unir>
+              <unir texto="Kay">pescado</unir>
+              <unir texto="Taman">borrego</unir>
+              <unir texto="Péepen">mariposa</unir>
+        </paxina>
+        <paxina id="11" >
+              <tipo>3</tipo>
+              <cabeceira>Tsol le xóoxot&apos; oochelo&apos;obo&apos;</cabeceira>
+              <imaxe>83ae17e26e7300897fb67af1d8d29ed5.jpg</imaxe>
+              <filas>5</filas>
+              <columnas>5</columnas>
+              <reixa>0</reixa>
+            <forma>0</forma>
+        </paxina>
+    </libro>
+</lim>
